@@ -1,1 +1,1 @@
-Welcome to the kong_study wiki!
+Welcome to the kong_study!
